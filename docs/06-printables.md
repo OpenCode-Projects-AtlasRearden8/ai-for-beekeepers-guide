@@ -11,6 +11,8 @@ The printable HTML versions live in the local website:
 - [Photo label sheet](../site/printables/photo-labels.html)
 - [Source-check log](../site/printables/source-log.html)
 - [Study plan and decision log](../site/printables/study-plan.html)
+- [Myth-checking drill worksheet](../site/printables/myth-drill.html)
+- [Local verification card](../site/printables/local-verification-card.html)
 
 Each page is set up with a print stylesheet. Open the page in a browser, press `Ctrl+P` or `Cmd+P`, choose portrait or landscape as noted, and print in black and white. The navigation and footer are hidden in print so you get a clean sheet.
 
@@ -237,6 +239,41 @@ The top half is a six-week plan with three small sessions per week. The bottom h
 - What I will watch
 
 The [myth-checking guide](05-myth-checking-and-study.md) explains how to fill it in.
+
+## Myth-checking drill worksheet
+
+**Use:** one sheet per claim. **Print:** portrait.
+
+The worksheet follows the five-step CLAIM method and gives you room to write:
+
+- The claim in one sentence
+- Who said it and why it sounded plausible
+- The source title, organization, date, and type
+- The label or legal issue, if any
+- The university extension source you checked and the date
+- The local person you asked and what they said
+- The decision: use it / skip it / ask again / not yet
+- The review date and what you will watch
+
+This is the paper version of the drills in the [myth-checking guide](05-myth-checking-and-study.md). It is useful at a club meeting because it turns a heated argument into a short, shared checklist.
+
+## Local verification card
+
+**Use:** one card at the front of the binder. **Print:** portrait.
+
+The card is for the names and numbers you will actually use:
+
+- County extension office and phone
+- State apiarist or inspector
+- Local club, meeting night, and contact
+- Mentor or experienced neighbor
+- Nearest bee lab or diagnostic service
+- State honey sales and labeling rules
+- Local mite monitoring threshold, source, and date
+- Feeding and winter guidance
+- Local bloom signals, swarm window, and last inspection date
+
+Update it every year. A card with last year's threshold is a trap. Do not write account passwords or other private credentials on this card.
 
 ## Annual hive audit
 

@@ -236,6 +236,23 @@ At the front of your binder, keep a page with these headings. Fill it in with yo
 
 Update the page each year. It will become more accurate than any generic calendar.
 
+## Verify the calendar locally before the season
+
+A checklist becomes useful when a local human helps you adjust it. Before the main season starts, ask these questions and write the answers on your [local verification card](../site/printables/local-verification-card.html):
+
+| Question | Who to ask | What to write down |
+| --- | --- | --- |
+| When does the main flow usually start and end here? | County extension office, club mentor | First and last bloom signals, not just dates |
+| When is the local swarm window? | Club swarm coordinator, experienced mentor | Typical start, peak, and end |
+| Which mite-monitoring method and threshold does the local extension recommend? | County extension office, state apiarist | Method, sample size, threshold, source, date |
+| What treatment window and products are commonly used here? | Extension office, inspector, label | Window, label constraints, withdrawal rules |
+| How do local beekeepers handle winter moisture and ventilation? | Club mentor, extension bulletin | Setup, mouse guard, entrance plan |
+| When do local beekeepers feed, and with what? | Extension office, mentor | Feed type, ratio, timing, supers status |
+| What are the state rules for hive movement, inspection, and honey sales? | State apiarist, department of agriculture | Rule summary, source, date |
+| Who do I call for a suspected disease or a deadout? | Extension office, state inspector | Contact, sample instructions, fee |
+
+Write the date next to each answer. An answer without a date is a rumor in nice handwriting.
+
 ## When the checklist and the hive disagree
 
 The hive wins. If the calendar says "add a super" but the hive is still small, do not add a super just to satisfy the list. If the calendar says "inspect every week" but the weather is cold and wet, wait for a better day. If the calendar says "treat now" but the label or your local extension says otherwise, follow the label and the local source.

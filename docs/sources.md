@@ -12,6 +12,8 @@ The beekeeping practices here are broad and conservative: inspect on calm days, 
 
 The AI prompts are written to organize and question, not to diagnose or prescribe. When a prompt touches a health or treatment topic, it includes a verification line. That line is the contract.
 
+If a claim cannot be checked against a university extension source and a local beekeeper, treat it as unverified. Unverified is not the same as false, but it is not a license to act.
+
 ## The source ladder
 
 Use this order when sources disagree:
@@ -48,6 +50,23 @@ site:extension.uga.edu honey bee pests
 
 Replace the topic with your actual question. Search results change, so record the title, organization, and date you accessed the page.
 
+### Topic-by-topic starting points
+
+Use these search phrases, then open the result and check the date and region. Do not treat a search snippet as the source.
+
+| Topic | Search phrase to try | Local check to add |
+| --- | --- | --- |
+| Mite monitoring | `varroa monitoring alcohol wash sugar roll` | Local method, sample size, threshold, and date |
+| Mite treatment | `varroa treatment label supers withdrawal` | Product label, state rules, local treatment window |
+| Wintering | `wintering honey bees moisture ventilation` | Local winter setup and microclimate |
+| Swarm management | `swarm prevention queen cells colony management` | Local swarm window and club swarm list |
+| Queen signs | `honey bee eggs larvae queen cells` | Mentor confirmation if the brood pattern is unclear |
+| Feeding | `feeding honey bees sugar syrup timing` | Local feed type, ratio, and supers status |
+| Honey sales | `honey labeling cottage food [state]` | State department of agriculture and county extension |
+| Disease concern | `honey bee brood disease diagnosis extension` | State inspector, bee lab, or extension diagnostic service |
+
+If a row does not apply to your area, write "not applicable here" and the reason. A blank row is a question you have not asked yet.
+
 ## Government and legal sources
 
 - **Your state department of agriculture** — apiary registration, inspection, movement rules, and sometimes treatment or sales guidance.
@@ -69,7 +88,7 @@ Local knowledge is the part AI cannot give you. Find at least two humans you can
 5. **Attend one club meeting.** Bring a notebook. Listen for the person who asks good questions and gives reasons, not just rules.
 6. **Ask a librarian.** Local history and community bulletin boards sometimes list clubs that are not online.
 
-When you find a mentor, ask permission before you call at odd hours. A good relationship is worth more than a hundred search results.
+When you find a mentor, ask permission before you call at odd hours. A good relationship is worth more than a hundred search results. Write the names, numbers, and best times on the [local verification card](../site/printables/local-verification-card.html) and keep it in the binder.
 
 ## What to ask a local expert
 

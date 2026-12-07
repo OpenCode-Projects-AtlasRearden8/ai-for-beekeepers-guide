@@ -83,7 +83,12 @@ test("README has a Usage section, runnable commands, and the required credit", (
   assert.match(readme, /Copyright \(c\) 2026 Asdale Dynamics, LLC/);
   assert.match(readme, /MIT License/);
   assert.match(readme, /http:\/\/localhost:8080/);
-  assert.ok(words(readme) > 400, "README should be substantive");
+  assert.match(readme, /What makes this different/i);
+  assert.match(readme, /Verification approach/i);
+  assert.match(readme, /For club mentors/i);
+  assert.match(readme, /Penn State Extension/);
+  assert.match(readme, /local-verification-card\.html/);
+  assert.ok(words(readme) > 900, "README should be substantive");
 });
 
 test("there are at least three real chapters and more than 3,000 total words", () => {
@@ -108,26 +113,34 @@ test("the chapters cover records, seasons, photos, myth-checking, printables, an
   assert.match(one, /20-minute setup/i);
   assert.match(one, /source ladder/i);
   assert.match(one, /Privacy rules/i);
+  assert.match(one, /How this manual was checked/i);
   assert.match(two, /sample entry/i);
   assert.match(two, /weekly 15-minute review/i);
   assert.match(two, /Prompt 1: Clean up rough notes/i);
   assert.match(two, /treatment calendar/i);
+  assert.match(two, /Verify the health fields with a human/i);
   assert.match(three, /swarm season/i);
   assert.match(three, /mite monitoring/i);
   assert.match(three, /late summer and fall/i);
+  assert.match(three, /Verify the calendar locally before the season/i);
   assert.match(four, /20260814_H03_mitecount_01\.jpg/);
   assert.match(four, /privacy/i);
   assert.match(five, /CLAIM method/i);
   assert.match(five, /Drill 1/i);
   assert.match(five, /Drill 8/i);
   assert.match(five, /six-week study plan/i);
+  assert.match(five, /20-minute club drill/i);
+  assert.match(five, /Build a low-energy study plan/i);
   assert.match(six, /Inspection sheet/i);
   assert.match(six, /Swarm-prep checklist/i);
   assert.match(six, /Mite-count log/i);
   assert.match(six, /Source-check log/i);
+  assert.match(six, /Myth-checking drill worksheet/i);
+  assert.match(six, /Local verification card/i);
   assert.match(sources, /University extension/i);
   assert.match(sources, /local beekeeping groups/i);
   assert.match(sources, /verification log/i);
+  assert.match(sources, /Topic-by-topic starting points/i);
 });
 
 test("local Markdown links resolve", () => {
@@ -217,12 +230,20 @@ test("the printable forms exist and contain their required sections", () => {
     "photo-labels.html": ["Photo Label Sheet", "YYYYMMDD", "TYPE"],
     "source-log.html": ["Source-Check Log", "university extension", "Local confirmation"],
     "study-plan.html": ["Six-week plan", "Decision log", "CLAIM method"],
+    "myth-drill.html": ["Myth-Checking Drill Worksheet", "Capture the claim", "Mark the decision"],
+    "local-verification-card.html": [
+      "Local Verification Card",
+      "County extension office",
+      "Local mite monitoring method",
+    ],
   };
 
   for (const [file, needles] of Object.entries(expected)) {
     const full = path.join(root, "site", "printables", file);
     assert.ok(existsSync(full), `missing printable ${file}`);
     const html = read(`site/printables/${file}`);
+    assert.match(html, /class="print-sheet"/, `${file} needs the print layout`);
+    assert.match(html, /href="index\.html"/, `${file} needs a link back to all forms`);
     for (const needle of needles) {
       assert.ok(html.includes(needle), `${file} is missing "${needle}"`);
     }

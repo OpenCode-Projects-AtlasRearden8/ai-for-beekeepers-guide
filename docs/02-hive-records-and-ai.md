@@ -312,6 +312,18 @@ At the end of the year, write a one-page audit per hive:
 
 Keep the audit at the front of the next year's tab. It is the most useful page you will write all year.
 
+## Verify the health fields with a human
+
+Some record fields are observations: date, weather, frames of bees, eggs seen, food stores. Write them down and compare them over time. Other fields carry more weight: a suspected disease, a treatment product, a dose, a withdrawal date, or a legal sales question. Those are not just record fields. They are decisions.
+
+Use this three-part check before you act:
+
+1. **The label.** Read the product label yourself. Write the product name, the date, the supers status, and the withdrawal end date in the record. If the label is ambiguous, write "check label" and stop.
+2. **The extension source.** Find the university extension or government bee-lab page for the topic. Save it in the source log with the date. Do not rely on a search-result snippet.
+3. **The local human.** Ask your county extension office, state inspector, or a respected club mentor. Write who you asked and what they said.
+
+The [local verification card](../site/printables/local-verification-card.html) is a one-page place to keep those contacts. The [source guide](sources.md) has the starting points and a claim-check table.
+
 ## Common record mistakes
 
 - **Recording only problems.** Record the baseline too. "No mites seen" is a data point.

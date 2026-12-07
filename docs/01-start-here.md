@@ -85,7 +85,7 @@ On one index card, write the names and contact details you will actually use:
 - Your state's rules for selling honey, if you sell
 - The three bloom signals you watch for spring flow
 
-Keep the card in the binder. This card is worth more than a hundred forum threads.
+Keep the card in the binder. This card is worth more than a hundred forum threads. There is a fill-in version at the [local verification card](../site/printables/local-verification-card.html).
 
 ## How AI fits, and how it does not
 
@@ -131,6 +131,12 @@ When advice conflicts, rank the source before you rank the confidence of the per
 7. **AI output.** A draft, a summary, or a study aid. Never the final authority.
 
 The [myth-checking drills](05-myth-checking-and-study.md) walk through this ladder with real claims, including a few that sound sensible until you check them.
+
+## How this manual was checked
+
+This manual does not ask you to trust it. It asks you to check it. The record fields, seasonal categories, photo workflow, and drill format were built around the topics covered by university extension programs and the questions local clubs hear every spring. The guide deliberately avoids exact treatment doses, regional mite thresholds, and legal interpretations because those must come from your label, your state, and your local experts.
+
+Before you act on a health, treatment, or legal question, use the source ladder and write down three things: the source you checked, the local person you asked, and the decision you made. The [source guide](sources.md) gives you the starting points and a log. If you cannot check a claim, do not act on it yet.
 
 ## A weekly rhythm that fits a busy life
 

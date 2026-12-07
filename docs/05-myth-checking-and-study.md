@@ -127,7 +127,21 @@ For each claim you check, write:
 - Decision and date:
 - What I will watch:
 
-Keep these in a section called "Decision log." In six months, it will be one of the most useful parts of your records.
+Keep these in a section called "Decision log." In six months, it will be one of the most useful parts of your records. There is a one-page version at the [myth-checking drill worksheet](../site/printables/myth-drill.html).
+
+At a club meeting, hand out the worksheet and give everyone five minutes to fill in one claim they heard this month. Then ask two people to read their "source checked" and "local person asked" lines. The point is not to embarrass anyone. It is to make the checking habit normal.
+
+## A 20-minute club drill
+
+If you help run a local club, try this short session:
+
+1. **Two minutes:** Ask each person to write one piece of advice they are unsure about.
+2. **Five minutes:** Have them fill in the claim, the source, and why it sounded plausible.
+3. **Five minutes:** Pairs trade sheets and look for a missing source or a missing local check.
+4. **Five minutes:** The group picks one claim and checks an extension site together.
+5. **Three minutes:** Each person writes one question for the county extension office or state inspector.
+
+Collect the questions and send them in one clear email. This turns a room full of opinions into a short list of checkable questions, and it gives beginners a safe way to participate.
 
 ## AI as a study partner, not an oracle
 
@@ -193,6 +207,20 @@ Key points: [YOUR SUMMARY]
 
 End with: "Local adaptation requires a local expert."
 ```
+
+### Prompt 6: Build a low-energy study plan
+
+```text
+I want a six-week beekeeping study plan. I can study [NUMBER] minutes per session,
+[NUMBER] sessions per week. My current focus is [TOPIC]. I have these resources:
+[LIST OF EXTENSION BULLETINS, BOOKS, OR NOTES].
+Build a week-by-week plan with one small output per week.
+Do not add facts or claim I have read something I have not.
+Mark anything that needs a local expert as "ask locally."
+End with: "Study plan only. Verify with the original sources."
+```
+
+Keep the plan small enough to finish. A plan that assumes three perfect hours a week is not a plan for a tired adult with a job.
 
 ## The six-week study plan
 
