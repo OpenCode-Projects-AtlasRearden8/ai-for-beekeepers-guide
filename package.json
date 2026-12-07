@@ -1,0 +1,17 @@
+{
+  "name": "ai-for-beekeepers-guide",
+  "version": "1.0.0",
+  "description": "A plain-English, local-first manual for hobby beekeepers who want AI help with hive records, seasonal checklists, photo labels, and source-checked study.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "test": "node scripts/build-site.mjs && node --test tests/*.test.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}
